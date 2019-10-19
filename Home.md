@@ -10,4 +10,4 @@
 
 ## Accommodation
 
-* Each room includes a queen bed. If you want to go with your loved one, it is possible. Contact us for more details.
+* Each room includes a queen bed. If you want to go with your loved one, it is possible: contact us for more details.
