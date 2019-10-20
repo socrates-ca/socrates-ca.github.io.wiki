@@ -8,11 +8,12 @@
 ## Travel
 * [[CarSharing]]: if you're going by car and have some seats available
 
-## Accommodation
+## The ticket for SoCraTes-CA includes
 
-The ticket for SoCraTes-CA includes:
-- Two nights (from March 15th to 17th) at [Selenia Lodge](https://www.selenialodge.com/)
-- 2 breakfasts, 2 lunches and 2 dinners
-- Winter and relaxation activities
+* Two nights (from March 15th to 17th) at [Selenia Lodge](https://www.selenialodge.com/)
+* 2 breakfasts, 2 lunches and 2 dinners
+* Winter and relaxation activities
+
+## Accommodation
 
 * Each room includes a Queen bed. If you want to go with your loved one, it is possible: [contact us](/socrates-ca/socrates-ca.github.io/wiki/Contacts) for more details.
