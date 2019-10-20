@@ -6,6 +6,7 @@
 * [[Contacts]]: for any problems during your stay or if you need help
 
 ## Travel
+
 * [[CarSharing]]: if you're going by car and have some seats available
 
 ## The ticket for SoCraTes-CA includes
@@ -16,4 +17,5 @@
 
 ## Accommodation
 
+* [[WhatToBring]]: for the things you'll need during your stay
 * Each room includes a Queen bed. If you want to go with your loved one, it is possible: [contact us](/socrates-ca/socrates-ca.github.io/wiki/Contacts) for more details.
