@@ -18,4 +18,4 @@
 ## Accommodation
 
 * [[WhatToBring]]: for the things you'll need during your stay
-* Each room includes a Queen bed. If you want to go with your loved one, it is possible: [contact us](/socrates-ca/socrates-ca.github.io/wiki/Contacts) for more details.
+* Each room includes a Queen bed. If you want to go with your loved one, it is possible but you will have to pay an extra fee for the extra food: [contact us](/socrates-ca/socrates-ca.github.io/wiki/Contacts) for more details.
