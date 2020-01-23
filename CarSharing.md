@@ -1,4 +1,4 @@
-If you are going by car and have some seats available :
+If you are going by car and have some seats available, or if your are looking for a car sharing:
 
 | Name                                              | Traveling from |  Comments                                           |
 |---------------------------------------------------|----------------|-----------------------------------------------------|
