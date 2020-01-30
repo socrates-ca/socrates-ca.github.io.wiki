@@ -7,7 +7,7 @@
 
 ## Travel
 
-* [[CarSharing]]: if you're going by car and have some seats available
+* [[CarSharing]]: if you are going by car and have some seats available, or if you are looking for a car-sharing
 
 ## The ticket for SoCraTes-CA includes
 
