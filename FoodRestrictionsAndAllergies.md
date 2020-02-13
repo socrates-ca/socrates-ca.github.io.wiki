@@ -1,0 +1,6 @@
+If you have any food restriction or allergy, please mention it below before March 1st:
+
+| Name                                              |  Food restriction or allergy                                           |
+|---------------------------------------------------| -----------------------------------------------------|
+| [Damien Beaufils](https://twitter.com/damienbeaufils) | No allergy or food restriction, but a preference for vegetarian food |
+|                                                   |                |                                                     
