@@ -9,6 +9,10 @@
 
 * [[CarSharing]]: if you are going by car and have some seats available, or if you are looking for a car-sharing
 
+## During your stay
+
+* [[FoodRestrictionsAndAllergies]]: to specify if you have any food restriction or allergy
+
 ## The ticket for SoCraTes-CA includes
 
 * Two nights (from March 13th to 15th) at [Selenia Lodge](https://www.selenialodge.com/)
