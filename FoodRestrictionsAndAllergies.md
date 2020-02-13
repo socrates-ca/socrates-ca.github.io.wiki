@@ -3,4 +3,5 @@ If you have any food restriction or allergy, please mention it below before Marc
 | Name                                              |  Food restriction or allergy                                           |
 |---------------------------------------------------| -----------------------------------------------------|
 | [Damien Beaufils](https://twitter.com/damienbeaufils) | No allergy or food restriction, but a preference for vegetarian food |
+| [Wouter De Rijck](https://twitter.com/ridingwolf) | No allergies, but a preference for vegetarian food |
 |                                                   |                |                                                     
