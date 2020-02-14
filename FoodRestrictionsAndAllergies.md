@@ -7,4 +7,5 @@ If you have any food restriction or allergy, please mention it below before Marc
 | [Khaled Souf](https://twitter.com/khaledsouf) | No allergy, food restriction only Pescatarian food (my wife also)|
 | [Badradine Boulahia](https://twitter.com/BadraOne)| No allergy, food restriction: no pork |
 | [Charles-William Desroches](https://twitter.com/cwdesroches)| No allergies 🔥 But vegetarian 😬 |
+| [Nicholas Lemay](https://twitter.com/codingpartner) | No allergy or food restriction|
 |                                                   |                |                                                     
