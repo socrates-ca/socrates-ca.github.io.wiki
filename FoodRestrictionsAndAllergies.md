@@ -9,3 +9,4 @@ If you have any food restriction or allergy, please mention it below before Marc
 | [Charles-William Desroches](https://twitter.com/cwdesroches)| No allergies 🔥 But vegetarian 😬 |
 | [Nicholas Lemay](https://twitter.com/codingpartner) | No allergy or food restriction|
 | Sebastien D'Errico                                | Fish and seafood allergies, I do not mind to bring my food :)     |                                                     
+| Tobias Goeschel                                 | Vegetarian     |                                                     
