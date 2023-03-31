@@ -15,9 +15,9 @@
 
 ## The ticket for SoCraTes-CA includes
 
-* Two nights (from March 13th to 15th) at [Selenia Lodge](https://www.selenialodge.com/)
-* 2 breakfasts, 2 lunches and 2 dinners
-* Winter and relaxation activities
+* Two nights (from October 13th to 15th) at [Selenia Lodge](https://www.selenialodge.com/)
+* 2 breakfasts, 2 lunches, and 2 dinners
+* Fall and relaxation activities
 
 ## Accommodation
 
