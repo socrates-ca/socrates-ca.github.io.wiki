@@ -1,4 +1,4 @@
-If you have any food restriction or allergy, please mention it below before March 1st:
+If you have any food restriction or allergy, please mention it below before October 1st:
 
 | Name                                              |  Food restriction or allergy                                           |
 |---------------------------------------------------| -----------------------------------------------------|
