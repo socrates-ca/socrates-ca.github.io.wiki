@@ -9,6 +9,14 @@
 
 * [[CarSharing]]: if you are going by car and have some seats available, or if you are looking for a car-sharing
 
+### Destination
+
+🏡 [Selenia Lodge](https://www.selenialodge.com/)
+
+679 chemin de Rockway Valley Route 364<br>
+Amherst, QC J0T 2L0, Canada<br>
+Domaine de Kanata Tremblant
+
 ## During your stay
 
 * [[FoodRestrictionsAndAllergies]]: to specify if you have any food restriction or allergy
