@@ -2,5 +2,5 @@ If you have any food restriction or allergy, please mention it below before Octo
 
 | Name                                              |  Food restriction or allergy                                           |
 |---------------------------------------------------| -----------------------------------------------------|
-| [Damien Beaufils](https://twitter.com/damienbeaufils) | No allergy or food restriction, but a preference for vegetarian food |
+| TBD | No allergy or food restriction, but a preference for vegetarian food |
 
