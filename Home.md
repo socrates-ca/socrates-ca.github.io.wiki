@@ -27,6 +27,12 @@ Domaine de Kanata Tremblant
 * 2 breakfasts, 2 lunches, and 2 dinners
 * Fall and relaxation activities
 
+### Refunds
+
+Tickets can not be refunded after August 15 (because of catering). 
+
+Reach out if you need a refund or find a solution. Tickets have no name attached to them. You can give yours to someone else if you can't attend.
+
 ## Accommodation
 
 * [[WhatToBring]]: for the things you'll need during your stay
