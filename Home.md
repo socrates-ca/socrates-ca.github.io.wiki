@@ -1,5 +1,6 @@
 * [Slack channel #socrates_ca](http://slack.softwarecraftsmanship.org/)
 * Twitter: [@SoCraTes_CA](http://twitter.com/SoCraTes_CA) - Hashtag [#SoCraTesCA](http://twitter.com/hashtag/SoCraTesCA), case-insensitive
+* [[Code of Conduct]]
 
 ## People
 
