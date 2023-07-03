@@ -34,6 +34,10 @@ Tickets can not be refunded after August 15 (because of catering).
 
 Reach out if you need a refund or find a solution. Tickets have no name attached to them. You can give yours to someone else if you can't attend.
 
+### Non-profit & sponsors
+
+We do not make any profit from the ticket price. [Our sponsors](https://socrates-ca.github.io/#sponsors) help us keep the price low for a 2-day code retreat in a typical cabin of the Laurentides, during Fall 🍁
+
 ## Accommodation
 
 * [[WhatToBring]]: for the things you'll need during your stay
