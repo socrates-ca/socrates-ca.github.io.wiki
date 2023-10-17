@@ -6,7 +6,7 @@
 * [Executable Specifications with Scrum: A Practical Guide to Agile Requirements Discovery](https://www.amazon.ca/-/fr/Mario-Cardinal/dp/0321784138)
 * [The Programmer's Brain](https://www.manning.com/books/the-programmers-brain)
 * [Software Design X-Rays](https://understandlegacycode.com/blog/key-points-of-software-design-x-rays)
-* [Creating Your Dojo](Upskill Your Organization for Digital Evolution](https://amzn.to/46tDeqs)
+* [Creating Your Dojo: Upskill Your Organization for Digital Evolution](https://amzn.to/46tDeqs)
 
 # Talks
 
