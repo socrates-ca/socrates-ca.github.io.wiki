@@ -21,28 +21,34 @@
 
 # Tools
 
+* https://trpc.io/
+
+## Refactoring and Legacy Code
+
 * https://github.com/nicoespeon/abracadabra
+* https://codescene.com/
+* https://github.com/smontanari/code-forensics
+* https://github.com/adamtornhill/code-maat
+* https://github.com/webpro/knip
+
+## Analog tools
+
 * https://getrocketbook.com/
 * https://reachcamera.logi.com/
 * https://remarkable.com/
 * https://whynote.co/en-us
 * https://getrocketbook.com/products/rocketbook-beacons
-* https://codescene.com/
-* https://github.com/smontanari/code-forensics
-* https://github.com/adamtornhill/code-maat
-* https://github.com/webpro/knip
-* https://trpc.io/
 
 # Others
 
-* https://github.com/emilybache?tab=repositories&q=kata&type=&language=&sort=
+* [Refactoring katas](https://github.com/emilybache?tab=repositories&q=kata&type=&language=&sort=)
+* [Refactoring moves catalog](https://refactoring.guru/refactoring/catalog)
 * https://github.com/SoCraTesUK/socrates-uk/wiki/List-of-awesome-people-to-recommend-to-new-devs
 * https://blog.pragmaticengineer.com/software-engineering-salaries-in-the-netherlands-and-europe/
-* https://refactoring.guru/refactoring/catalog
 * https://source.coveo.com/2022/03/30/software-engineering-it-s-all-about-abstraction/
 * https://www.infoq.com/presentations/reading-code/
-* https://www.nationwidechildrens.org/family-resources-education/700childrens/2021/06/why-pronouns-matter-101
+* [Why pronouns matter](https://www.nationwidechildrens.org/family-resources-education/700childrens/2021/06/why-pronouns-matter-101)
 * https://thinkinglabs.io/articles/2021/10/25/on-the-evilness-of-feature-branching-why-do-teams-use-feature-branches.html#:~:text=In%20all%20honesty%2C%20it%20is,literally%20do%20something%20about%20it
-* https://scunconf.com/
+* [Software Unconference](https://scunconf.com/)
 * https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/
-* https://ted.dev/products/jitterted-tdd-game.html
+* [The TDD board game](https://ted.dev/products/jitterted-tdd-game.html)
