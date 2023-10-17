@@ -43,12 +43,12 @@
 
 * [Refactoring katas](https://github.com/emilybache?tab=repositories&q=kata&type=&language=&sort=)
 * [Refactoring moves catalog](https://refactoring.guru/refactoring/catalog)
-* https://github.com/SoCraTesUK/socrates-uk/wiki/List-of-awesome-people-to-recommend-to-new-devs
-* https://blog.pragmaticengineer.com/software-engineering-salaries-in-the-netherlands-and-europe/
-* https://source.coveo.com/2022/03/30/software-engineering-it-s-all-about-abstraction/
-* https://www.infoq.com/presentations/reading-code/
+* [Awesome people to recommend to new devs](https://github.com/SoCraTesUK/socrates-uk/wiki/List-of-awesome-people-to-recommend-to-new-devs)
+* [Software engineering salaries in Netherlands and Europe](https://blog.pragmaticengineer.com/software-engineering-salaries-in-the-netherlands-and-europe/)
+* [Software engineering is all about abstraction](https://source.coveo.com/2022/03/30/software-engineering-it-s-all-about-abstraction/)
+* [Reading Code](https://www.infoq.com/presentations/reading-code/)
 * [Why pronouns matter](https://www.nationwidechildrens.org/family-resources-education/700childrens/2021/06/why-pronouns-matter-101)
-* https://thinkinglabs.io/articles/2021/10/25/on-the-evilness-of-feature-branching-why-do-teams-use-feature-branches.html#:~:text=In%20all%20honesty%2C%20it%20is,literally%20do%20something%20about%20it
+* [On the evilness of feature branching](https://thinkinglabs.io/articles/2021/10/25/on-the-evilness-of-feature-branching-why-do-teams-use-feature-branches.html#:~:text=In%20all%20honesty%2C%20it%20is,literally%20do%20something%20about%20it)
 * [Software Unconference](https://scunconf.com/)
-* https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/
+* [The Engineer/Manager pendulum](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/)
 * [The TDD board game](https://ted.dev/products/jitterted-tdd-game.html)
