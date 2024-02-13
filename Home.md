@@ -22,9 +22,9 @@ Domaine de Kanata Tremblant
 
 * [[FoodRestrictionsAndAllergies]]: to specify if you have any food restriction or allergy
 
-## The ticket for SoCraTes-CA includes
+## Your ticket for SoCraTes Canada includes
 
-* Two nights (from October 13th to 15th) at [Selenia Lodge](https://www.selenialodge.com/)
+* Two nights (from October 4th to 6th) at [Selenia Lodge](https://www.selenialodge.com/)
 * 2 breakfasts, 2 lunches, and 2 dinners
 * Fall and relaxation activities
 
